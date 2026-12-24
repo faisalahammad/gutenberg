@@ -240,7 +240,7 @@ Contain the block elements used to display a comment, like the title, date, auth
 
 ## Comments
 
-An advanced block that allows displaying post comments using different visual configurations.
+Display post comments with a layout you can customize.
 
 -	**Name:** [core/comments](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comments/)
 -	**Category:** [theme](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/)
@@ -630,7 +630,7 @@ Embed a simple playlist.
 
 ## Playlist track
 
-Playlist track.
+Add an audio track to a playlist.
 
 -	**Name:** [core/playlist-track](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-media/core-block-playlist-track/)
 -	**Category:** [media](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-media/)
@@ -649,7 +649,7 @@ This block is deprecated. Please use the Avatar block, the Author Name block, an
 
 ## Author Biography
 
-The author biography.
+Display the biography of the post author.
 
 -	**Name:** [core/post-author-biography](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-author-biography/)
 -	**Category:** [theme](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/)
@@ -657,7 +657,7 @@ The author biography.
 
 ## Author Name
 
-The author name.
+Display the name of the post author.
 
 -	**Name:** [core/post-author-name](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-author-name/)
 -	**Category:** [theme](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/)
@@ -755,7 +755,7 @@ Contain the block elements used to render a post, like the title, date, featured
 
 ## Post Terms
 
-Post terms.
+Display the categories, tags, or other terms of a post.
 
 -	**Name:** [core/post-terms](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-terms/)
 -	**Category:** [theme](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/)
@@ -800,7 +800,7 @@ Give special visual emphasis to a quote from your text.
 
 ## Query Loop
 
-An advanced block that allows displaying post types based on different query parameters and visual configurations.
+Display posts or other post types based on your query settings.
 
 -	**Name:** [core/query](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-query/)
 -	**Category:** [theme](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/)
@@ -1100,7 +1100,7 @@ Contain the block elements used to render a taxonomy term, like the name, descri
 
 ## Terms Query
 
-An advanced block that allows displaying taxonomy terms based on different query parameters and visual configurations.
+Display taxonomy terms based on your query settings.
 
 -	**Name:** [core/terms-query](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-terms-query/)
 -	**Category:** [theme](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/)

@@ -8,7 +8,7 @@
 - [Comment Date](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comment-date/) — `core/comment-date`: Display the date on which the comment was posted.
 - [Comment Edit Link](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comment-edit-link/) — `core/comment-edit-link`: Display a link to edit the comment in the WordPress Dashboard. This link is only visible to users with the edit comment capability.
 - [Comment Reply Link](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comment-reply-link/) — `core/comment-reply-link`: Display a link to reply to a comment.
-- [Comments](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comments/) — `core/comments`: An advanced block that allows displaying post comments using different visual configurations.
+- [Comments](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comments/) — `core/comments`: Display post comments with a layout you can customize.
 - [Comments Pagination](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comments-pagination/) — `core/comments-pagination`: Display a paginated navigation to next/previous set of comments, when applicable.
 - [Comments Next Page](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comments-pagination-next/) — `core/comments-pagination-next`: Display the next comment's page link.
 - [Comments Page Numbers](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-comments-pagination-numbers/) — `core/comments-pagination-numbers`: Display a list of page numbers for comments pagination.
@@ -17,8 +17,8 @@
 - [Login/out](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-loginout/) — `core/loginout`: Show login & logout links.
 - [Navigation](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-navigation/) — `core/navigation`: A collection of blocks that allow visitors to get around your site.
 - [Pattern Placeholder](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-pattern/) — `core/pattern`: Show a block pattern.
-- [Author Biography](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-author-biography/) — `core/post-author-biography`: The author biography.
-- [Author Name](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-author-name/) — `core/post-author-name`: The author name.
+- [Author Biography](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-author-biography/) — `core/post-author-biography`: Display the biography of the post author.
+- [Author Name](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-author-name/) — `core/post-author-name`: Display the name of the post author.
 - [Comments Count](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-comments-count/) — `core/post-comments-count`: Display a post's comments count.
 - [Comments Form](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-comments-form/) — `core/post-comments-form`: Display a post's comments form.
 - [Comments Link](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-comments-link/) — `core/post-comments-link`: Display the link to the current post comments.
@@ -28,10 +28,10 @@
 - [Featured Image](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-featured-image/) — `core/post-featured-image`: Display a post's featured image.
 - [Post Navigation Link](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-navigation-link/) — `core/post-navigation-link`: Display the next or previous post link that is adjacent to the current post.
 - [Post Template](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-template/) — `core/post-template`: Contain the block elements used to render a post, like the title, date, featured image, content or excerpt, and more.
-- [Post Terms](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-terms/) — `core/post-terms`: Post terms.
+- [Post Terms](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-terms/) — `core/post-terms`: Display the categories, tags, or other terms of a post.
 - [Time to Read](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-time-to-read/) — `core/post-time-to-read`: Show minutes required to finish reading the post. Can also show a word count.
 - [Title](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-post-title/) — `core/post-title`: Display the title of a post, page, or any other content-type.
-- [Query Loop](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-query/) — `core/query`: An advanced block that allows displaying post types based on different query parameters and visual configurations.
+- [Query Loop](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-query/) — `core/query`: Display posts or other post types based on your query settings.
 - [No Results](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-query-no-results/) — `core/query-no-results`: Contain the block elements used to render content when no query results are found.
 - [Pagination](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-query-pagination/) — `core/query-pagination`: Display a paginated navigation to next/previous set of posts, when applicable.
 - [Next Page](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-query-pagination-next/) — `core/query-pagination-next`: Display the next posts page link.
@@ -48,6 +48,6 @@
 - [Term Description](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-term-description/) — `core/term-description`: Display the description of categories, tags and custom taxonomies when viewing an archive.
 - [Term Name](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-term-name/) — `core/term-name`: Display the name of a taxonomy term.
 - [Term Template](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-term-template/) — `core/term-template`: Contain the block elements used to render a taxonomy term, like the name, description, and more.
-- [Terms Query](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-terms-query/) — `core/terms-query`: An advanced block that allows displaying taxonomy terms based on different query parameters and visual configurations.
+- [Terms Query](https://developer.wordpress.org/block-editor/reference-guides/core-blocks/core-blocks-theme/core-block-terms-query/) — `core/terms-query`: Display taxonomy terms based on your query settings.
 
 <!-- END TOKEN(Autogenerated block API docs) -->

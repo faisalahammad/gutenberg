@@ -4,7 +4,7 @@
 	"name": "core/post-author-name",
 	"title": "Author Name",
 	"category": "theme",
-	"description": "The author name.",
+	"description": "Display the name of the post author.",
 	"textdomain": "default",
 	"attributes": {
 		"isLink": {
